@@ -1,0 +1,17 @@
+Create a full-stack web application called "Smart Job Portal" using the MERN stack (MongoDB, Express.js, React.js, Node.js). The application should have a clean, modern, and responsive user interface with a blue and white color theme.
+
+The system must include user authentication where users can register with name, email, and password, and log in securely. Only registered users should be able to access the application.
+
+After login, users should see a dashboard displaying their name, profile image, number of applied jobs, and number of enrolled courses in a card-based layout.
+
+The application must include a Jobs section with at least 15–20 job listings. Each job should display detailed information such as job title, required skills, location, and salary. Users should be able to apply for jobs, and upon clicking the apply button, a full-screen popup message saying "Successfully Applied for Job 🥳" should appear. The applied jobs count must update dynamically on the dashboard.
+
+Include a Profile section where users can add and update personal and professional details such as mobile number, address, LinkedIn URL, GitHub URL, and profile image. These details should be displayed in a structured and professional layout, and links should be clickable.
+
+Add a Courses section where users can view recommended courses based on missing skills. Each course should have an enroll button, and when enrolling, users must provide basic details like name, email, and phone number. The number of enrolled courses should update on the dashboard.
+
+Include a basic Resume Analyzer feature where users can upload a resume, and the system extracts skills (using simple parsing) and displays detected skills and missing skills.
+
+The application should use React for the frontend, Node.js and Express for backend APIs, and MongoDB for data storage. The UI should be visually appealing, with proper spacing, cards, buttons, and smooth navigation using a sidebar that includes Dashboard, Jobs, Profile, and Courses sections.
+
+Ensure the code is clean, modular, beginner-friendly, and follows best practices for a MERN stack application.
