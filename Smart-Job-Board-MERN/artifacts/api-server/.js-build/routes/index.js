@@ -1,0 +1,17 @@
+import { Router } from "express";
+import healthRouter from "./health.js";
+import authRouter from "./auth.js";
+import jobsRouter from "./jobs.js";
+import profileRouter from "./profile.js";
+import coursesRouter from "./courses.js";
+import resumeRouter from "./resume.js";
+import dashboardRouter from "./dashboard.js";
+const router = Router();
+router.use(healthRouter);
+router.use(authRouter);
+router.use(jobsRouter);
+router.use(profileRouter);
+router.use(coursesRouter);
+router.use(resumeRouter);
+router.use(dashboardRouter);
+export default router;

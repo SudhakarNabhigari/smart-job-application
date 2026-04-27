@@ -1,0 +1,30 @@
+[2m2:24:24 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/auth/me[39m
+Error: connect ECONNREFUSED 127.0.0.1:5000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1645:16)
+[2m2:24:24 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/dashboard/summary[39m
+Error: connect ECONNREFUSED 127.0.0.1:5000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1645:16)
+[2m2:24:26 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/dashboard/summary[39m
+Error: connect ECONNREFUSED 127.0.0.1:5000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1645:16)
+[2m2:24:26 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/auth/me[39m
+Error: connect ECONNREFUSED 127.0.0.1:5000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1645:16)
+[2m2:24:28 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/dashboard/summary[39m
+Error: connect ECONNREFUSED 127.0.0.1:5000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1645:16)
+[2m2:24:32 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/dashboard/summary[39m
+Error: connect ECONNREFUSED 127.0.0.1:5000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1645:16)
+X [ERROR] Could not resolve "C:\\Users\\Lenovo\\OneDrive\\Documents\\New project\\Smart-Job-Board-MERN\\artifacts\\smart-job-portal\\vite.config.ts"
+
+[31mfailed to load config from C:\Users\Lenovo\OneDrive\Documents\New project\Smart-Job-Board-MERN\artifacts\smart-job-portal\vite.config.ts[39m
+[2m2:30:17 PM[22m [31m[1m[vite][22m[39m Build failed with 1 error:
+error: Could not resolve "C:\\Users\\Lenovo\\OneDrive\\Documents\\New project\\Smart-Job-Board-MERN\\artifacts\\smart-job-portal\\vite.config.ts"
+[2m2:30:17 PM[22m [31m[1m[vite][22m[39m server restart failed
+[2m2:30:22 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/dashboard/summary[39m
+Error: connect ECONNREFUSED 127.0.0.1:5000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1645:16)
+[2m2:30:25 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/auth/me[39m
+Error: connect ECONNREFUSED 127.0.0.1:5000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1645:16)

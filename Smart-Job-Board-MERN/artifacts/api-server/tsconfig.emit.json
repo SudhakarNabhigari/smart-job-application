@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "outDir": "./.js-build",
+    "declaration": false,
+    "sourceMap": false,
+    "inlineSourceMap": false,
+    "inlineSources": false,
+    "noEmitOnError": false,
+    "allowJs": false,
+    "checkJs": false
+  },
+  "include": ["src/**/*"]
+}
